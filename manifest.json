@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Artifact HTML Downloader",
+  "description": "Download the HTML source of the Claude artifact in the current tab with one click.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "102",
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "https://claude.ai/code/artifact/*",
+    "https://*.claudeusercontent.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Download Claude artifact HTML",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "commands": {
+    "download-artifact": {
+      "suggested_key": {
+        "default": "Alt+Shift+H"
+      },
+      "description": "Download the current Claude artifact as HTML"
+    }
+  }
+}
